@@ -2,8 +2,8 @@
 # Description: Raw unique domain list
 # Homepage: https://github.com/hzzmonetvn/blacklist
 # Author: hzzmonetvn
-# Last Updated: 2026-12-01 08:45:36 UTC
-# Total Domains: 270423
+# Last Updated: 2026-12-01 08:48:43 UTC
+# Total Domains: 270420
 #
 0-1.ir
 0-105.com
@@ -9793,7 +9793,6 @@ adcleanerpage.com
 adclear.baur.de
 adclear.net
 adclerks.com
-adclick.g.doubleclick.net
 adclick.pk
 adclicka.com
 adclickad.com
@@ -16889,7 +16888,6 @@ alnuingarret.cyou
 alnurswyejuzu.website
 alo-moves.pxf.io
 alo.alohii.com
-aloc-control-plus.amap.com
 alocdn.com
 aloftriottomato.com
 alog-default.umeng.com
@@ -174558,7 +174556,6 @@ rezfdhzncvoqv.site
 rezhiv.ru
 rezimszhfahxb.space
 rezina-diski.com.ua
-rezvorck.github.io
 rezxx.sbs
 rezync.com
 rf-arch.com
