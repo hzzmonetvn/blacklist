@@ -36,16 +36,8 @@ https://raw.githubusercontent.com/badmojr/1Hosts/master/Lite/domains.wildcards
 # AdAway
 https://raw.githubusercontent.com/AdAway/adaway.github.io/master/hosts.txt
 
-# AdGuard DNS filter
-https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
-
 # AdGuard Mobile Ads filter
 https://filters.adtidy.org/extension/chromium/filters/11.txt
 
-# Perflyst's Smart-TV Blocklist
-https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/SmartTV.txt
-
-# RU AdList
-https://easylist-downloads.adblockplus.org/advblock.txt
 
 
