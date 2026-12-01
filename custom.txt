@@ -132,3 +132,4 @@
 ||logbak.hicloud.com^
 ||analytics-api.samsunghealthcn.com^
 ||xxx.heimaoip.com^
+@@||githubusercontent.com^
