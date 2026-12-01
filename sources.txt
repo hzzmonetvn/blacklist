@@ -28,16 +28,3 @@ https://adguardteam.github.io/HostlistsRegistry/assets/filter_63.txt
 # HaGeZi's Xiaomi Tracker Blocklist
 https://adguardteam.github.io/HostlistsRegistry/assets/filter_60.txt
 
-# --- NextDNS Blocklists (https://github.com/nextdns/blocklists) ---
-
-# 1Hosts (Lite)
-https://raw.githubusercontent.com/badmojr/1Hosts/master/Lite/domains.wildcards
-
-# AdAway
-https://raw.githubusercontent.com/AdAway/adaway.github.io/master/hosts.txt
-
-# AdGuard Mobile Ads filter
-https://filters.adtidy.org/extension/chromium/filters/11.txt
-
-
-
