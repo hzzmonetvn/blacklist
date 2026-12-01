@@ -1,8 +1,6 @@
 # Custom Block Rules
 # Dinh dang domain.com hoac ||domain.com^
 
-
-||aloc-control-plus.amap.com^
 ||dns.wechat.com^
 ||vpopup.vnpay.vn^
 ||appsflyersdk.com^
@@ -27,19 +25,13 @@
 ||s0.2mdn.net^
 ||googlesyndication.com^
 ||doubleclick.net^
-||stats.g.doubleclick.net^
 ||pagead2.googlesyndication.com^
 ||tpc.googlesyndication.com^
 ||www.googleadservices.com^
 ||www.googletagservices.com^
-||googleads.g.doubleclick.net^
-||securepubads.g.doubleclick.net^
-||pagead46.l.doubleclick.net^
 ||adeventtracker.spotify.com^
 ||ads-fa.spotify.com^
 ||heads-ec.spotify.com^
-||pubads.g.doubleclick.net^
-||adclick.g.doubleclick.net^
 ||audio-ads.spotify.com^
 ||sg.hlth.io.mi.com^
 ||cn.interconnectapi.micloud.xiaomi.net^
@@ -51,7 +43,6 @@
 ||sgminorshort.wechat.com^
 ||amap.com^
 ||jtwlgl.hb.chinamobile.com^
-||rezvorck.github.io^
 ||spcilent.wg.spotify.com^
 ||preview-ai.engine.miui.com^
 ||mb-inbound-prod-alb-1410088889.ap-southeast-1.elb.amazonaws.com^
