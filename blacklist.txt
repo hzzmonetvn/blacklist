@@ -2,7 +2,7 @@
 ! Description: Unified, cleaned, and deduplicated DNS ad/tracker blocklist
 ! Homepage: https://github.com/hzzmonetvn/blacklist
 ! Author: hzzmonetvn
-! Last Updated: 2026-12-01 08:48:43 UTC
+! Last Updated: 2026-12-01 08:53:01 UTC
 ! Total Rules: 270420
 !
 ||0-1.ir^
