@@ -37,6 +37,8 @@ IGNORED_DOMAINS = {
     "ip6-allnodes", "ip6-allrouters", "ip6-allhosts", "0.0.0.0", "127.0.0.1"
 }
 
+DNS_SAFE_MODIFIERS = {"important", "all", "dnsrewrite"}
+
 def extract_domain(line: str) -> str:
     """Extract and validate clean domain name from diverse blocklist syntax."""
     line = line.strip()
@@ -60,13 +62,23 @@ def extract_domain(line: str) -> str:
     if line.startswith("*."):
         line = line[2:]
 
-    # Adblock syntax: ||example.com^ or ||example.com^$third-party
+    # Adblock syntax: only accept whole-domain DNS rules (||domain^ or ||domain^$important/all/dnsrewrite).
+    # Skip URL/path/extension rules (^*.gif, ^/path) and browser-scoped modifiers ($domain=, $image, $popup, etc.).
     if line.startswith("||"):
         line = line[2:]
         if "^" in line:
-            line = line.split("^")[0]
+            line, tail = line.split("^", 1)
+            if tail:
+                if not tail.startswith("$"):
+                    return ""
+                mods = [m.split("=", 1)[0].strip().lower() for m in tail[1:].split(",") if m.strip()]
+                if any(m not in DNS_SAFE_MODIFIERS for m in mods):
+                    return ""
         elif "$" in line:
-            line = line.split("$")[0]
+            line, mod_str = line.split("$", 1)
+            mods = [m.split("=", 1)[0].strip().lower() for m in mod_str.split(",") if m.strip()]
+            if any(m not in DNS_SAFE_MODIFIERS for m in mods):
+                return ""
 
     # Hosts format: 0.0.0.0 example.com or 127.0.0.1 example.com
     parts = line.split()
