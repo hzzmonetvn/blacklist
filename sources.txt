@@ -1,15 +1,43 @@
 # Danh sach cac nguon blacklist upstream
 # Moi dong 1 URL, ho tro format hosts hoac adblock
 
+# --- AdGuard Home ---
 # AdGuard DNS filter
 https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt
-
-# HzzMonet
-https://abpvn.com/vip/hzzmonet.txt
 
 # AdGuard DNS Popup Hosts filter
 https://adguardteam.github.io/HostlistsRegistry/assets/filter_59.txt
 
+# --- NextDNS / AdGuard Home (Core Ads & Trackers) ---
+# OISD Blocklist Big
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_27.txt
+
+# HaGeZi's Pro Blocklist
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_48.txt
+
+# HaGeZi's Threat Intelligence Feeds (Malware/Phishing)
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_44.txt
+
+# 1Hosts (Lite)
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_24.txt
+
+# Steven Black's List
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_33.txt
+
+# Peter Lowe's Blocklist
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_3.txt
+
+# Dan Pollock's List
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_4.txt
+
+# --- Vietnam ---
+# HzzMonet (ABPVN VIP)
+https://abpvn.com/vip/hzzmonet.txt
+
+# HostsVN
+https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts
+
+# --- Native / OEM Tracker Blocklists (HaGeZi) ---
 # HaGeZi's Apple Tracker Blocklist
 https://adguardteam.github.io/HostlistsRegistry/assets/filter_67.txt
 
@@ -27,4 +55,3 @@ https://adguardteam.github.io/HostlistsRegistry/assets/filter_63.txt
 
 # HaGeZi's Xiaomi Tracker Blocklist
 https://adguardteam.github.io/HostlistsRegistry/assets/filter_60.txt
-
