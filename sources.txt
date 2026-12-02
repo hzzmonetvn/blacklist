@@ -55,3 +55,68 @@ https://adguardteam.github.io/HostlistsRegistry/assets/filter_63.txt
 
 # HaGeZi's Xiaomi Tracker Blocklist
 https://adguardteam.github.io/HostlistsRegistry/assets/filter_60.txt
+
+# --- Extra Tracking Blocklists ---
+# ShadowWhisperer Tracking List
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_69.txt
+
+# HaGeZi's LG webOS Tracker Blocklist
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_72.txt
+
+# HaGeZi's Huawei Tracker Blocklist
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_73.txt
+
+# --- Regional / Country Blocklists ---
+# NOR: Dandelion Sprouts nordiske filtre
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_13.txt
+
+# POL: Polish filters for Pi-hole
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_14.txt
+
+# KOR: YousList
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_15.txt
+
+# VNM: ABPVN List
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_16.txt
+
+# SWE: Frellwit's Swedish Hosts File
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_17.txt
+
+# IRN: PersianBlocker list
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_19.txt
+
+# MKD: Macedonian Pi-hole Blocklist
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_20.txt
+
+# CHN: anti-AD
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_21.txt
+
+# IDN: ABPindo
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_22.txt
+
+# KOR: filterslists-KO
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_25.txt
+
+# TUR: turk-adlist
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_26.txt
+
+# CHN: AdRules DNS List
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_29.txt
+
+# HUN: Hufilter
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_35.txt
+
+# LIT: EasyList Lithuania
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_36.txt
+
+# TUR: Turkish Ad Hosts
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_40.txt
+
+# POL: CERT Polska List of malicious domains
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_41.txt
+
+# ISR: EasyList Hebrew
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_43.txt
+
+# UKR: Ukrainian Security Filter
+https://adguardteam.github.io/HostlistsRegistry/assets/filter_62.txt
