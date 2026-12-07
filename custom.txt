@@ -133,3 +133,8 @@
 ||analytics-api.samsunghealthcn.com^
 ||xxx.heimaoip.com^
 @@||s.youtube.com^
+@@||play-lh.googleusercontent.com^$important
+@@||support.wechat.com^$important
+@@||s.youtube.com^$important
+@@||oth.bls.mdt.qq.com^$important
+@@||oth.str.mdt.qq.com^$important
