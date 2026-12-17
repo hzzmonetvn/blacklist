@@ -5,11 +5,11 @@
 ! Last Updated: 2026-12-16 11:23:25 UTC
 ! Total Rules: 8
 !
-||youtube.com^$dnsrewrite=91.239.7.227
-||www.youtube.com^$dnsrewrite=91.239.7.227
-||m.youtube.com^$dnsrewrite=91.239.7.227
-||youtubei.googleapis.com^$dnsrewrite=91.239.7.227
-||googlevideo.com^$dnsrewrite=91.239.7.227
-||*.googlevideo.com^$dnsrewrite=91.239.7.227
-||redirector.googlevideo.com^$dnsrewrite=91.239.7.227
-||manifest.googlevideo.com^$dnsrewrite=91.239.7.227
+||youtube.com^$dnsrewrite=108.177.125.105
+||www.youtube.com^$dnsrewrite=108.177.125.105
+||m.youtube.com^$dnsrewrite=108.177.125.105
+||youtubei.googleapis.com^$dnsrewrite=108.177.125.105
+||googlevideo.com^$dnsrewrite=108.177.125.105
+||*.googlevideo.com^$dnsrewrite=108.177.125.105
+||redirector.googlevideo.com^$dnsrewrite=108.177.125.105
+||manifest.googlevideo.com^$dnsrewrite=108.177.125.105
